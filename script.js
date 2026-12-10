@@ -59,6 +59,8 @@ updateScrollProgress();
 const learningFields = [
   "Programming",
   "Artificial Intelligence",
+  "Clip Editing",
+  "AI-Assisted Editing",
   "Software Development",
   "Game Development",
   "Cybersecurity",
